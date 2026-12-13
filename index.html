@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Urvee Sharma – Data Science Portfolio</title>
+<meta name="description" content="Urvee Sharma, B.Tech CSE (Data Science) at SRM IST Delhi NCR. Analytics, SQL, Python and machine learning projects.">
+<meta property="og:title" content="Urvee Sharma – Data Science Portfolio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://2hina.github.io/UrveePortfolio/">
+<meta property="og:description" content="B.Tech CSE (Data Science) student at SRM IST Delhi NCR. Analytics, SQL, Python and machine learning projects.">
+<meta property="og:image" content="https://2hina.github.io/UrveePortfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://2hina.github.io/UrveePortfolio/og-image.png">
+<meta name="theme-color" content="#101014">
+<link rel="canonical" href="https://2hina.github.io/UrveePortfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101014'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23F2F0EC'%3EU%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#101014;--ch:#1B1A22;--sl:#292735;--iv:#F2F0EC;--lv:#8270B9;--st:#A9B9D9;--si:#C5C3CC;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--g);color:var(--iv);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Archivo,sans-serif;margin:0;line-height:.95;letter-spacing:-.02em}
+.mono{font:500 .74rem "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--si)}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--st);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:120px 0;position:relative}
+.light{background:var(--iv);color:var(--g)}
+.light .mono{color:#5b5966}
+h2{font-size:clamp(2.6rem,7vw,5.5rem);font-weight:800;margin:10px 0 40px}
+.gl{background:rgba(41,39,53,.55);border:1px solid rgba(255,255,255,.1);border-radius:14px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 20px 50px rgba(0,0,0,.35)}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:var(--lv);z-index:60}
+#dock{position:fixed;z-index:50;top:calc(14px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:5px;border-radius:999px}
+#dock a{padding:6px 12px;border-radius:999px;text-decoration:none;font:500 .72rem "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--si)}
+#dock a.on{background:var(--iv);color:var(--g)}
+@media(max-width:860px){#dock{top:auto;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:calc(100% - 16px);justify-content:space-between}#dock a{padding:8px 3px;font-size:.58rem;flex:1;text-align:center;letter-spacing:0}section{padding:84px 0}body{padding-bottom:64px}}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;border:1px solid rgba(255,255,255,.25);text-decoration:none;font:500 .9rem Inter;transition:background .3s,color .3s,transform .3s}
+.btn:hover{background:var(--iv);color:var(--g)}
+.btn.p{background:var(--iv);color:var(--g);border-color:var(--iv)}
+.btn.p:hover{background:var(--lv);border-color:var(--lv);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+/* hero */
+#home{min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:100px 0 60px}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none}
+.hg{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:end;position:relative}
+@media(max-width:860px){.hg{grid-template-columns:1fr}}
+.name{font-size:clamp(4.4rem,17vw,12.5rem);font-weight:900;line-height:.82;letter-spacing:-.04em}
+.name span{display:block}.name span+span{margin-left:.35em;color:transparent;-webkit-text-stroke:1.5px var(--iv)}
+.tag{font-size:clamp(1.3rem,2.6vw,2rem);margin:26px 0 12px;color:var(--st)}
+.desc{max-width:46ch;color:var(--si)}
+.meta{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12)}
+.meta b{display:block;font:700 1.15rem Archivo}
+.stage{position:relative;height:380px}
+.robot{position:absolute;left:50%;top:50%;width:200px;margin:-170px 0 0 -100px;animation:fl 9s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-7px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:bl 6s infinite}
+@keyframes bl{0%,95%,100%{transform:scaleY(1)}97.5%{transform:scaleY(.1)}}
+.say{position:absolute;left:50%;top:0;transform:translateX(-50%);padding:8px 14px;font-size:.8rem;text-align:center;max-width:230px;transition:opacity .5s}
+.hint{position:absolute;bottom:-34px;left:0}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* about */
+.ag{display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:start}
+@media(max-width:860px){.ag{grid-template-columns:1fr;gap:30px}}
+.big{font-size:clamp(1.5rem,3.2vw,2.4rem);line-height:1.25;font-family:"Instrument Serif",serif}
+.big em{color:var(--st)}
+.fact{padding:26px}.fact div{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.fact div:last-child{border:0}.fact b{text-align:right;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 14px;font-size:.85rem;color:var(--si)}
+/* skills */
+.sk{border-top:1px solid rgba(255,255,255,.14)}
+.sr{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:26px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+@media(max-width:700px){.sr{grid-template-columns:1fr;gap:12px}}
+.sl{display:flex;flex-wrap:wrap;gap:10px}
+.sl button{font:500 1rem Inter;padding:10px 18px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--iv);cursor:pointer;transition:all .3s}
+.sl button:hover,.sl button.on{background:var(--lv);border-color:var(--lv)}
+.sr.alt .sl button{border-style:dashed;color:var(--si)}
+#sdesc{min-height:28px;margin-top:20px;color:var(--st)}
+/* experience */
+.cc{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+@media(max-width:860px){.cc{grid-template-columns:1fr}}
+.cc>div{padding:32px}
+.tl{display:flex;height:6px;gap:4px;margin:18px 0 6px}.tl i{flex:1;background:linear-gradient(90deg,var(--lv),var(--st));border-radius:3px}
+.cc ul{padding-left:18px;margin:20px 0 0}.cc li{margin-bottom:8px;color:var(--si)}
+.dash{stroke-dasharray:4 7;animation:ds 3s linear infinite}@keyframes ds{to{stroke-dashoffset:-22}}
+/* projects */
+.pf{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;align-items:center;margin-bottom:110px}
+.pf .pn{grid-column:1/8}.pf .pt{grid-column:9/13}.pf.rev .pn{grid-column:6/13;grid-row:1}.pf.rev .pt{grid-column:1/5;grid-row:1}
+@media(max-width:860px){.pf{display:block;margin-bottom:70px}.pf .pt{margin-top:22px}}
+.pn{border-radius:10px;overflow:hidden;cursor:pointer;aspect-ratio:16/10;border:0;padding:0;display:block;width:100%;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;box-shadow:0 24px 60px rgba(16,16,20,.25)}
+.pn:hover,.pn:focus-visible{box-shadow:0 34px 80px rgba(16,16,20,.38)}
+.pn svg{width:100%;height:100%;display:block}
+.pt h3{font-size:clamp(2rem,4vw,3.2rem);font-weight:800;margin:10px 0 14px}
+.pt p{margin:0 0 16px;color:#3b3946}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}.tg span{border:1px solid rgba(16,16,20,.25);border-radius:999px;padding:3px 12px;font:500 .72rem "JetBrains Mono",monospace}
+.lnk{background:none;border:0;border-bottom:1px solid var(--g);padding:0 0 3px;font:500 .95rem Inter;cursor:pointer;color:var(--g)}
+.lnk:hover{color:var(--lv);border-color:var(--lv)}
+dialog{border:0;background:transparent;color:var(--iv);padding:16px;max-width:660px;width:100%}
+dialog::backdrop{background:rgba(10,10,14,.7);backdrop-filter:blur(6px)}
+dialog .gl{background:#1B1A22;padding:32px}
+dialog h3{font-size:2rem;margin:8px 0 12px}dialog li{color:var(--si);margin-bottom:6px}
+.tba{border:1px dashed var(--si);border-radius:999px;padding:4px 14px;font-size:.8rem;color:var(--si)}
+/* achievements */
+.ar{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:30px 0;border-top:1px solid rgba(255,255,255,.14);align-items:baseline}
+.ar:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.ar h3{font-size:clamp(1.8rem,4vw,3rem);font-weight:800}.ar p{margin:8px 0 0;color:var(--si)}
+/* certs */
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.ct{padding:26px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .4s,transform .4s}
+.ct:hover{border-color:rgba(169,185,217,.6);transform:translateY(-3px)}
+.ct h3{font-size:1.25rem;font-weight:700;line-height:1.15;margin-bottom:8px}
+/* contact */
+.cgd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+@media(max-width:760px){.cgd{grid-template-columns:1fr}}
+.cl{display:flex;flex-direction:column;gap:8px;min-height:150px;padding:24px;text-decoration:none;transition:border-color .4s,transform .4s;min-width:0}
+.cl:hover{border-color:rgba(169,185,217,.6);transform:translateY(-3px)}
+.cl svg{width:24px;height:24px;color:var(--st);margin-bottom:auto}
+.cl b{font:700 1.05rem Archivo;overflow-wrap:anywhere;line-height:1.3}
+footer{padding:30px 0 40px;border-top:1px solid rgba(255,255,255,.1);color:var(--si);font-size:.9rem}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+#spot{position:fixed;inset:0;pointer-events:none;z-index:2;background:radial-gradient(420px at var(--mx,50%) var(--my,30%),rgba(130,112,185,.14),transparent 65%)}
+#home,#contact{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px}
+section[data-n]{overflow:hidden}
+section[data-n]::before{content:attr(data-n);position:absolute;right:1%;top:24px;font:900 clamp(9rem,26vw,22rem)/1 Archivo;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.07);pointer-events:none;letter-spacing:-.05em}
+.light[data-n]::before{-webkit-text-stroke-color:rgba(16,16,20,.09)}
+.name i{display:inline-block;font-style:normal;transition:transform .5s cubic-bezier(.2,.7,.2,1),color .3s}.name i:hover{transform:translateY(-12px) rotate(-3deg);color:var(--lv)}
+.mq{overflow:hidden;border-block:1px solid rgba(255,255,255,.12);padding:16px 0;background:var(--ch);position:relative;z-index:1}
+.mq div{display:flex;width:max-content;animation:mq 40s linear infinite}
+.mq span{font:900 clamp(2rem,5vw,4rem) Archivo;text-transform:uppercase;white-space:nowrap;padding-right:.6em;letter-spacing:-.02em}
+.mq span:nth-child(even){color:transparent;-webkit-text-stroke:1px var(--si)}
+.mq.r div{animation-direction:reverse;animation-duration:55s}.mq:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.fc{position:absolute;padding:7px 14px;border-radius:999px;font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.06em;white-space:nowrap;transition:transform .25s ease-out}
+@media(max-width:860px){.fc{display:none}.stage{height:320px}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:36px}
+.stats div{padding:16px 0;border-top:1px solid rgba(255,255,255,.2)}
+.stats b{display:block;font:800 2.8rem/1 Archivo}
+.term{margin-top:44px;overflow:hidden}
+.term header{padding:11px 16px;border-bottom:1px solid rgba(255,255,255,.1);display:flex;gap:6px;align-items:center}
+.term header i{width:9px;height:9px;border-radius:50%;background:var(--lv)}
+#to{padding:16px;height:220px;overflow:auto;font:.84rem/1.6 "JetBrains Mono",monospace;color:var(--si);white-space:pre-wrap}
+#to b{color:var(--st);font-weight:500}
+.term form{display:flex;align-items:center;border-top:1px solid rgba(255,255,255,.1)}
+.term input{flex:1;background:transparent;border:0;color:var(--iv);padding:14px 16px 14px 8px;font:.9rem "JetBrains Mono",monospace;min-width:0}
+.term input:focus{outline:0}.term form:focus-within{border-color:var(--lv)}
+.pf .pn{grid-column:1/8}.pf .pt{grid-column:8/13;padding-left:10px}.pf.rev .pn{grid-column:6/13}.pf.rev .pt{grid-column:1/6;padding:0 10px 0 0}
+.big-n{font:900 clamp(5rem,11vw,8rem)/.8 Archivo;color:transparent;-webkit-text-stroke:1px rgba(16,16,20,.28);margin-bottom:14px}
+.st{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 20px}.st span{padding:9px 14px;border-radius:10px;background:rgba(16,16,20,.05);border:1px solid rgba(16,16,20,.12);font-size:.8rem;line-height:1.3}.st b{display:block;font:800 1.5rem Archivo}
+.fl{list-style:none;padding:0;margin:0 0 22px;counter-reset:s}.fl li{display:flex;gap:12px;padding:10px 0;border-top:1px solid rgba(16,16,20,.14);transition:padding .3s,color .3s;font-size:.92rem}
+.fl li::before{counter-increment:s;content:"0" counter(s);font:500 .72rem "JetBrains Mono",monospace;color:var(--lv);padding-top:3px}.fl li:hover{padding-left:10px;color:var(--lv)}
+.pn svg{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.pn:hover svg{transform:scale(1.06)}
+.pn polyline,.pn path{stroke-dasharray:1600;stroke-dashoffset:1600;transition:stroke-dashoffset 2.2s ease .3s}.pn.in polyline,.pn.in path{stroke-dashoffset:0}
+.pn g[fill="#A9B9D9"] rect{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform 1s cubic-bezier(.2,.7,.2,1)}.pn.in g[fill="#A9B9D9"] rect{transform:scaleY(1)}
+.pn g[fill="#A9B9D9"] rect:nth-child(2){transition-delay:.15s}.pn g[fill="#A9B9D9"] rect:nth-child(3){transition-delay:.3s}.pn g[fill="#A9B9D9"] rect:nth-child(4){transition-delay:.45s}.pn g[fill="#A9B9D9"] rect:nth-child(5){transition-delay:.6s}
+dialog{max-height:92vh;overflow:auto}dialog .st span{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14)}dialog .fl li{border-color:rgba(255,255,255,.12)}
+#achievements,#certifications,#contact{min-height:100vh}
+#bot{position:fixed;right:16px;top:90px;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:8px;transition:top .9s cubic-bezier(.2,.7,.2,1),opacity .5s}
+#bot.off{opacity:0;pointer-events:none}
+#bt{width:62px;height:62px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(41,39,53,.72);backdrop-filter:blur(14px);cursor:pointer;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.45);animation:fl 9s ease-in-out infinite}
+#bt:hover{border-color:var(--st)}
+#bb{padding:8px 12px;font-size:.8rem;max-width:210px;opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s;pointer-events:none}#bb.on{opacity:1;transform:none}
+#bp{position:fixed;right:16px;bottom:24px;width:min(370px,calc(100vw - 24px));height:min(520px,72vh);z-index:70;display:flex;flex-direction:column;overflow:hidden}
+#bp[hidden]{display:none}
+#bp header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,.1)}
+#bp header button{background:none;border:0;color:var(--iv);font-size:1.4rem;cursor:pointer;line-height:1}
+#bl{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px;font-size:.88rem}
+#bl p{margin:0;padding:9px 13px;border-radius:14px;max-width:90%;white-space:pre-wrap;line-height:1.5}
+#bl .bm{background:rgba(255,255,255,.07);align-self:flex-start}#bl .me{background:var(--lv);align-self:flex-end}
+#bl .btn{margin:8px 6px 0 0;font-size:.82rem;padding:9px 16px}
+#bq{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+#bq button{background:transparent;border:1px solid rgba(255,255,255,.2);border-radius:999px;color:var(--iv);padding:5px 12px;font:.78rem Inter;cursor:pointer}#bq button:hover{background:var(--iv);color:var(--g)}
+#bf{display:flex;gap:8px;padding:10px 12px;border-top:1px solid rgba(255,255,255,.1)}
+#bi{flex:1;min-width:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:999px;color:var(--iv);padding:10px 14px;font:.88rem Inter}
+#bi:focus{outline:0;border-color:var(--lv)}
+@media(max-width:860px){#bp{bottom:74px;right:12px;height:min(480px,66vh)}}
+.name{grid-column:1/-1;white-space:nowrap;font-size:clamp(2.2rem,9vw,8rem);margin-bottom:22px}.name span{display:inline}.name span+span{margin-left:.04em}
+.game{margin-top:44px;overflow:hidden}.gh,.gf{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px}.gh{border-bottom:1px solid rgba(255,255,255,.1)}.gf{border-top:1px solid rgba(255,255,255,.1)}
+.gh b{color:var(--iv);font-weight:500}
+#gc{display:block;width:100%;height:auto;touch-action:pan-y;cursor:crosshair;background:radial-gradient(70% 90% at 50% 100%,rgba(130,112,185,.22),transparent)}#gc:focus-visible{outline-offset:-3px}
+.btn:disabled{opacity:.4;pointer-events:none}
+.ct{justify-content:flex-start;min-height:0}.ct h3{margin:0}
+.cth{display:block;width:100%;aspect-ratio:4/3;border:1px solid rgba(255,255,255,.12);padding:0;border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--sl);margin:14px 0}.cth img{width:100%;height:100%;object-fit:contain;background:#14141a;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.cth:hover img,.cth:focus-visible img{transform:scale(1.05)}
+.cph{aspect-ratio:4/3;border:1px dashed rgba(255,255,255,.22);border-radius:8px;display:grid;place-items:center;text-align:center;padding:12px;margin:14px 0}
+#lb{max-width:min(980px,96vw)}#lb .gl{padding:16px;background:#1B1A22}#lb img{display:block;width:100%;max-height:74vh;object-fit:contain;border-radius:8px;background:#0c0c10}#lb p{margin:12px 0}
+a.lnk{text-decoration:none;margin-left:20px;display:inline-block}
+.stats b.t{font-size:1.45rem;line-height:1.15;margin-bottom:6px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div><div id="spot" aria-hidden="true"></div>
+<nav id="dock" class="gl" aria-label="Sections"></nav>
+<main>
+<section id="home" data-l="Home"><div class="orb" id="o1" style="width:520px;height:520px;background:var(--lv);right:-120px;top:-100px"></div><div class="orb" id="o2" style="width:420px;height:420px;background:var(--st);left:-160px;bottom:-140px;opacity:.14"></div>
+<div class="w hg"><h1 class="name"><span>URVEE</span> <span>SHARMA</span></h1><div>
+<p class="mono">Portfolio</p>
+
+<p class="tag serif">Exploring Data. Finding Patterns. Building Insights.</p>
+<p class="desc">Computer Science Engineering student specializing in Data Science, interested in analytics, machine learning, and transforming complex data into meaningful insights.</p>
+<div class="row"><a class="btn p" href="#projects" data-go>Explore my work</a><a class="btn" href="Urvee_Sharma_Resume.pdf" download>Download resume</a></div>
+<div class="meta"><div><span class="mono">Degree</span><b>B.Tech CSE · Data Science</b></div><div><span class="mono">CGPA</span><b>9.69 / 10</b></div><div><span class="mono">Graduation</span><b>2028</b></div></div>
+</div>
+<div class="stage"><span class="gl fc" data-d="26" style="left:0;top:24%">Python</span><span class="gl fc" data-d="-20" style="right:0;top:16%">SQL</span><span class="gl fc" data-d="32" style="left:4%;bottom:14%">Power BI</span><span class="gl fc" data-d="-28" style="right:0;bottom:22%">Machine Learning</span><span class="gl fc" data-d="14" style="left:38%;bottom:0">Pandas</span><div class="gl say" id="say" role="status" aria-live="polite">Hi Urvee! Ready to explore some data?</div>
+<svg class="robot" id="robot" viewBox="0 0 200 300" role="img" aria-label="Sleek AI companion illustration">
+<defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2F0EC"/><stop offset=".5" stop-color="#C5C3CC"/><stop offset="1" stop-color="#6c6a7c"/></linearGradient><linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1A22"/><stop offset="1" stop-color="#08080c"/></linearGradient><filter id="gw" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<ellipse cx="100" cy="150" rx="94" ry="28" fill="none" stroke="#A9B9D9" stroke-opacity=".25" transform="rotate(-18 100 150)"/>
+<g id="head"><rect x="36" y="50" width="128" height="94" rx="44" fill="url(#m)"/><rect x="46" y="62" width="108" height="68" rx="32" fill="url(#v)"/><path d="M56 72Q100 60 144 72" stroke="#fff" stroke-opacity=".14" stroke-width="2" fill="none"/><g id="eyes"><rect class="eye" x="68" y="86" width="22" height="7" rx="3.5" fill="#A9B9D9" filter="url(#gw)"/><rect class="eye" x="110" y="86" width="22" height="7" rx="3.5" fill="#A9B9D9" filter="url(#gw)"/></g><rect x="86" y="110" width="28" height="2.5" rx="1.2" fill="#8270B9" opacity=".8"/></g>
+<rect x="88" y="142" width="24" height="14" rx="5" fill="#4a4858"/>
+<path d="M64 158H136Q148 158 146 172L134 232Q130 252 100 254Q70 252 66 232L54 172Q52 158 64 158Z" fill="url(#m)"/><rect x="82" y="184" width="36" height="3" rx="1.5" fill="#8270B9" filter="url(#gw)"/><rect x="88" y="196" width="24" height="2" rx="1" fill="#1B1A22" opacity=".4"/>
+</svg></div>
+<a class="hint mono" href="#about" data-go>Scroll ↓</a></div></section>
+
+<div class="mq" data-t="Exploring Data|Finding Patterns|Building Insights|Python|SQL|Power BI"></div>
+<section id="about" data-l="About"><div class="w"><p class="mono rv">About</p><h2 class="rv">Data, <span class="serif" style="font-weight:400">with</span> curiosity.</h2>
+<div class="ag"><div class="rv"><p class="big">I’m a third-year Computer Science student specializing in Data Science at SRM Institute of Science and Technology, Delhi NCR. I learn by <em>building</em>, working across Python, SQL, Excel and Power BI, and this summer I completed a cybersecurity internship that gave me a grounding in networking and security platforms.</p>
+<div class="chips"><span>Data Analytics</span><span>Data Science</span><span>Machine Learning</span><span>Data Visualization</span><span>Analytical problem-solving</span></div></div>
+<aside class="gl fact rv"><div><span class="mono">Program</span><b>B.Tech CSE, Data Science</b></div><div><span class="mono">University</span><b>SRM IST, Delhi NCR</b></div><div><span class="mono">CGPA</span><b>9.69 / 10</b></div><div><span class="mono">Graduation</span><b>2028</b></div><div><span class="mono">Based in</span><b>Ghaziabad, India</b></div></aside></div></div></section>
+
+<section id="skills" data-l="Skills"><div class="w"><p class="mono rv">Skills</p><h2 class="rv">Technical toolkit</h2><div class="sk rv" id="sk"></div><p id="sdesc" class="mono" role="status" aria-live="polite">Select a skill for a short note.</p><div class="gl term rv"><header><i></i><i></i><i></i><span class="mono" style="margin-left:10px">interactive terminal</span></header><div id="to" role="log" aria-live="polite"></div><form id="tf"><label for="ti" class="mono" style="padding-left:16px">$</label><input id="ti" autocomplete="off" spellcheck="false" placeholder="type help"></form></div></div></section>
+
+<section id="experience" data-l="Experience"><div class="w"><p class="mono rv">Experience</p><h2 class="rv">Security console</h2>
+<div class="cc rv"><div class="gl"><span class="mono">Auxiliary Digitech · 1 May 2026 – 31 Jul 2026</span><h3 style="font-size:2rem;margin:12px 0 0">Cybersecurity Intern</h3><div class="tl" aria-hidden="true"><i></i><i></i><i></i></div><div class="mono" style="display:flex;justify-content:space-between"><span>May</span><span>Jun</span><span>Jul</span></div>
+<ul><li>Learned computer networking fundamentals.</li><li>Worked with SentinelOne and Zscaler security platforms.</li><li>Created rules and dashboards using these platforms.</li></ul></div>
+<div class="gl" style="display:grid;place-items:center"><svg viewBox="0 0 300 220" style="width:100%;max-width:340px" role="img" aria-label="Abstract network diagram: Networking, SentinelOne, Zscaler, Rules and dashboards"><g stroke="#8270B9" stroke-width="1.2"><line class="dash" x1="150" y1="110" x2="48" y2="42"/><line class="dash" x1="150" y1="110" x2="252" y2="42"/><line class="dash" x1="150" y1="110" x2="52" y2="182"/><line class="dash" x1="150" y1="110" x2="248" y2="182"/></g><circle cx="150" cy="110" r="24" fill="none" stroke="#A9B9D9"/><circle cx="150" cy="110" r="5" fill="#A9B9D9"/><g fill="#8270B9"><circle cx="48" cy="42" r="6"/><circle cx="252" cy="42" r="6"/><circle cx="52" cy="182" r="6"/><circle cx="248" cy="182" r="6"/></g><g font-family="JetBrains Mono" font-size="10" fill="#C5C3CC" text-anchor="middle"><text x="48" y="66">Networking</text><text x="252" y="66">SentinelOne</text><text x="52" y="206">Zscaler</text><text x="248" y="206">Dashboards</text><text x="150" y="150">Rules</text></g></svg></div></div></div></section>
+
+<section id="projects" class="light" data-l="Work"><div class="w"><p class="mono rv">Work</p><h2 class="rv">Selected work.</h2><p class="mono" style="margin:-20px 0 70px">All five projects show real screenshots.</p><div id="pj"></div></div></section>
+
+<section id="achievements" data-l="Wins"><div class="w"><p class="mono rv">Recognition</p><h2 class="rv">Wins &amp; credentials</h2><p class="mono">Achievements</p><div id="ac" class="rv"></div><p class="mono" style="margin-top:80px">Certifications</p><div class="cg" id="cg" style="margin-top:20px"></div><p class="mono" style="margin-top:80px">Open source</p><div class="cg" id="cg2" style="margin-top:20px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))"></div></div></section>
+
+
+
+<div class="mq r" data-t="Analytics|Visualization|Machine Learning|Curiosity|Insights"></div>
+<section id="contact" data-l="Contact" style="background:var(--ch)"><div class="w"><p class="mono rv">Contact</p><h2 class="rv">Let’s Create<br><span class="serif" style="font-weight:400">Something Meaningful.</span></h2>
+<p class="rv" style="max-width:46ch;color:var(--si)">Interested in data, technology, collaboration, or interesting opportunities? Let’s connect.</p>
+<div class="cgd rv">
+<a class="gl cl" href="mailto:urvee.sharma0111@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><span class="mono">Email me</span><b>urvee.sharma0111@gmail.com</b></a>
+<a class="gl cl" href="https://linkedin.com/in/urvee-sharma" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2.5 2.5 0 015 0v3"/></svg><span class="mono">LinkedIn</span><b>urvee-sharma</b></a>
+<a class="gl cl" href="https://github.com/2hina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.5"/><circle cx="7" cy="18" r="2.5"/><circle cx="17" cy="9" r="2.5"/><path d="M7 8.5v7M17 11.5c0 3-5 2-9.5 5"/></svg><span class="mono">GitHub</span><b>2hina</b></a></div><div class="gl game rv"><div class="gh"><span class="mono">Mini game · Data Catcher</span><span class="mono">Score <b id="gs">0</b> · Best <b id="gb">0</b> · Lives <b id="gv">3</b></span></div><canvas id="gc" width="800" height="320" tabindex="0" aria-label="Data Catcher game. Use the left and right arrow keys, or drag, to move the robot. Catch the round data points and avoid the square bugs."></canvas><div class="gf"><span class="mono" id="gm" role="status" aria-live="polite">Catch the round data points, dodge the square bugs.</span><span style="display:flex;gap:8px"><button class="btn" id="gq" type="button" disabled>Stop</button><button class="btn p" id="gp" type="button">Start game</button></span></div></div></div></section>
+</main>
+<footer><div class="w"><span>Urvee Sharma · Built with curiosity and a love for data.</span><span>© <span id="yr"></span> · <a href="Urvee_Sharma_Resume.pdf" download>Resume</a></span></div></footer>
+<div id="bot" class="off"><div class="gl" id="bb" aria-hidden="true"></div><button id="bt" aria-label="Open assistant chat" aria-expanded="false" aria-controls="bp"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="16" width="84" height="62" rx="28" fill="url(#m)"/><rect x="16" y="24" width="68" height="46" rx="20" fill="url(#v)"/><g id="bEyes" style="transition:transform .4s"><rect class="eye" x="30" y="43" width="14" height="5" rx="2.5" fill="#A9B9D9"/><rect class="eye" x="56" y="43" width="14" height="5" rx="2.5" fill="#A9B9D9"/></g><path d="M34 86Q50 94 66 86" stroke="#C5C3CC" stroke-width="5" fill="none" stroke-linecap="round"/></svg></button></div>
+<div id="bp" class="gl" role="dialog" aria-label="Portfolio assistant" hidden><header><span class="mono">Portfolio assistant</span><button id="bx" aria-label="Close assistant">×</button></header><div id="bl" role="log" aria-live="polite"></div><div id="bq"></div><form id="bf"><input id="bi" aria-label="Ask a question or write a message" placeholder="Ask something…" autocomplete="off"><button class="btn p" type="submit">Send</button></form></div>
+<dialog id="lb" aria-label="Certificate image"><div class="gl"><img id="lbi" alt=""><p class="mono" id="lbc"></p><button class="btn" id="lbx" type="button">Close</button></div></dialog>
+<dialog id="dlg" aria-labelledby="dt"><div class="gl"><p class="mono" id="dn"></p><h3 id="dt"></h3><p class="mono" id="dtech"></p><img id="dimg" alt="" hidden style="width:100%;border-radius:8px;margin:6px 0 14px;background:#fff"><p class="mono" id="dnote" style="margin-top:0">Illustrative preview, not a screenshot.</p><div class="st" id="dst"></div><p class="mono">Workflow</p><ol class="fl" id="dfl"></ol><p class="mono">Key features</p><ul id="dp"></ul><div class="row" id="dl"></div><div class="row"><button class="btn" id="dx">Close</button></div></div></dialog>
+<script>
+/* ===== EDIT CONTENT HERE (set repo/demo to a URL when ready) ===== */
+const skills=[["Programming",[["Python","General-purpose language for data work"],["C++","Fundamentals and problem solving"],["SQL","Joins, indexes and querying"]]],["Analytics",[["Excel","Cleaning and analysis"],["Power BI","Interactive dashboards"]]],["Libraries",[["NumPy","Numerical arrays"],["Pandas","Tabular data wrangling"],["Matplotlib","Plotting"],["Seaborn","Statistical charts"]]],["Tools",[["Git","Version control"],["GitHub","Hosting and collaboration"],["VS Code","Editor"],["Jupyter Notebook","Interactive notebooks"]]],["Additional exposure",[["Computer Networking","From my internship"],["SentinelOne","Used in my internship"],["Zscaler","Used in my internship"]],1]];
+const projects=[
+{n:"Movie Ratings Analytics Dashboard",s:"Audience versus critic ratings across 500+ films.",t:["Power BI","Excel"],v:"movie",bg:"#1B1A22",p:["Analyzed 500+ films across Letterboxd and Rotten Tomatoes.","Compared audience and critic rating patterns across genres and languages.","Identified rating differences across six genre categories, including Drama-History.","Created interactive filters and KPI visualizations: average IMDb votes, critic and audience scores."],repo:"https://github.com/2hina/Top-Movies-Based-on-Audience-and-Critics-Ratings",demo:null,shot:1},
+{n:"ScholarScout",s:"A scholarship discovery and matching platform.",t:["Python","SQL","HTML"],v:"sch",bg:"#fff",p:["Aggregated 500+ scholarship listings from 10+ sources.","Built a scholarship discovery and filtering system.","Matched listings using CGPA, location, and field of study.","Implemented SQL joins and indexed queries."],repo:"https://github.com/Aryan-1712/ScholarScout",demo:"https://scholarscout.onrender.com/",shot:1},
+{n:"FinFlow",s:"A personal finance tracker with spending insight.",t:["Python","Pandas","Matplotlib","SQL"],v:"fin",bg:"#14151b",p:["Built a personal finance tracking application.","Tracked income, expenses, and savings goals.","Created monthly summaries and spending visualizations.","Implemented an SQL-backed storage layer."],repo:"https://github.com/Aryan-1712/FinFlow",demo:"https://finflow-main.onrender.com/",shot:1},
+{n:"MindMade",s:"An AI-powered mental health companion.",t:["Django","Python","SQLite","NLP"],v:"mind",bg:"#292735",p:["Developed a conversational chatbot using NLP-based sentiment analysis.","Implemented a journaling module.","Visualized emotional trends over time.","Used SQLite for structured data storage."],repo:"https://github.com/2hina/MindMate",demo:"https://mind-mate-khaki.vercel.app",shot:1},
+{n:"Stock Market Trend Prediction & Analysis System",s:"Classifies whether a stock closes UP or DOWN, then explains, backtests and serves the results.",t:["Python","scikit-learn","XGBoost","Streamlit"],v:"stock",bg:"#1B1A22",st:[["4","Models vs a baseline"],["3","Prediction horizons"],["5","Dashboard pages"]],fl:["Collect daily OHLCV data with yfinance, then clean it","Engineer leakage-safe technical indicators","Train and compare models with chronological validation","Explain, backtest and serve results in a Streamlit dashboard"],p:["Classifies whether a stock’s close will be UP or DOWN after a configurable horizon: next day, 3 days or next week.","Engineered technical indicators from OHLCV data: returns, SMA/EMA distance, RSI, MACD, Bollinger bands, volatility and volume features.","Compared Logistic Regression, Random Forest, XGBoost and SVM against a majority-class baseline, using chronological validation and TimeSeriesSplit tuning with no look-ahead leakage.","Explained predictions with feature importance, permutation importance and SHAP.","Backtested BUY / HOLD / SELL signals with transaction costs, reporting max drawdown, Sharpe ratio and a buy-and-hold benchmark.","Served everything in an interactive Streamlit dashboard. Educational project, not financial advice."],repo:"https://github.com/2hina/stock-trend-prediction",demo:"https://stock-trend-prediction-analysis.streamlit.app",shot:1}];
+const X=[{st:[["500+","Films analyzed"],["85.58","Avg critic rating"],["85.75","Avg audience rating"],["431.52K","Avg IMDb votes"]],fl:["Collect audience and critic ratings from Letterboxd and Rotten Tomatoes","Compare audience vs critic ratings by genre, with an interactive genre filter","Break movies down by language, top directors and production by year","Track KPIs: average critic rating, audience rating and IMDb votes"]},{st:[["500+","Listings"],["10+","Sources"],["3","Match criteria"]],fl:["Aggregate scholarship listings from 10+ sources","Store and index the data in SQL","Search and filter by award amount, field of study, GPA, scholarship type and student status","Match by CGPA, location and field of study with SQL joins and indexed queries"]},{st:[["3","Income, expenses, goals"],["Monthly","Spending summaries"],["SQL","Backed storage"]],fl:["Log income and expenses, savings goals and subscriptions","Persist transactions in an SQL-backed layer","Summarize each month and break spending down by category","Review trends, a financial health score and AI insights on a dashboard"]},{st:[["NLP","Sentiment analysis"],["Journal","Mood module"],["SQLite","Sessions and history"]],fl:["Chat with an AI companion that uses NLP-based sentiment analysis","Track moods and record entries in the journaling module","Visualize emotional trends over time","Move between Calm Zone, AI Chat and Therapists from one dashboard"]}];projects.forEach((p,i)=>Object.assign(p,X[i]));
+const wins=[["Top 40","teams","CIPD Product Development Hackathon, IIIT Delhi"],["Top 10","teams","Ideathon organized by IGDTUW"],["Contributor","& Campus Ambassador","GirlScript Summer of Code (GSSoC) 2026"]];
+const CERT_IMGS=["img/cert-infosys-python.jpg", "img/cert-microsoft-ai-ml.jpg", "img/cert-google-data.jpg", "img/cert-udemy-data-analyst.jpg", "img/gssoc-contributor.jpg"];
+const certs=[["Python for Data Science","Infosys Springboard"],["Foundations of AI and Machine Learning","Microsoft"],["Data, Data, Everywhere","Google Career Certificates"],["Data Analyst Bootcamp: From Basic to Advanced","Udemy"],["GSSoC 2026 Contributor","GirlScript Summer of Code"]].map((c,i)=>[...c,CERT_IMGS[i]||null]);
+/* ===== ENGINE ===== */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const E=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const RM=matchMedia("(prefers-reduced-motion:reduce)").matches,FINE=matchMedia("(pointer:fine)").matches;
+$("#yr").textContent=new Date().getFullYear();
+const short={Home:"Home",About:"About",Skills:"Skills",Experience:"Exp.",Work:"Work",Wins:"Wins",Certs:"Certs",Contact:"Contact"};
+const secs=$$("main section");
+$("#dock").innerHTML=secs.map(s=>`<a href="#${s.id}" data-go aria-label="${E(s.id)}">${short[s.dataset.l]||s.dataset.l}</a>`).join("");
+document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(a){e.preventDefault();document.getElementById(a.getAttribute("href").slice(1)).scrollIntoView({behavior:RM?"auto":"smooth"})}});
+/* skills */
+$("#sk").innerHTML=skills.map(g=>`<div class="sr${g[2]?" alt":""}"><span class="mono">${E(g[0])}</span><div class="sl">${g[1].map(i=>`<button data-d="${E(i[1])}" aria-pressed="false">${E(i[0])}</button>`).join("")}</div></div>`).join("");
+$("#sk").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#sk button").forEach(x=>{x.classList.remove("on");x.setAttribute("aria-pressed","false")});b.classList.add("on");b.setAttribute("aria-pressed","true");$("#sdesc").textContent=b.textContent+" — "+b.dataset.d};
+/* project art */
+const art={
+movie:`<rect width="800" height="500" fill="#1B1A22"/><circle cx="640" cy="130" r="170" fill="#8270B9" opacity=".25"/><g fill="#A9B9D9" opacity=".9"><rect x="70" y="260" width="40" height="150"/><rect x="130" y="200" width="40" height="210"/><rect x="190" y="290" width="40" height="120"/><rect x="250" y="170" width="40" height="240"/><rect x="310" y="230" width="40" height="180"/></g><g fill="#8270B9"><rect x="80" y="230" width="20" height="30"/><rect x="140" y="160" width="20" height="40"/><rect x="200" y="250" width="20" height="40"/><rect x="260" y="120" width="20" height="50"/></g><text x="70" y="90" font-family="Archivo" font-weight="900" font-size="64" fill="#F2F0EC">500+</text><text x="70" y="120" font-family="JetBrains Mono" font-size="14" fill="#C5C3CC">FILMS · AUDIENCE VS CRITIC</text><g fill="none" stroke="#F2F0EC" stroke-opacity=".3"><rect x="470" y="250" width="260" height="150" rx="6"/><line x1="470" y1="300" x2="730" y2="300"/><line x1="470" y1="350" x2="730" y2="350"/></g>`,
+sch:`<rect width="800" height="500" fill="#fff"/><rect x="70" y="60" width="440" height="46" rx="23" fill="#F2F0EC" stroke="#101014" stroke-opacity=".15"/><circle cx="98" cy="83" r="8" fill="none" stroke="#101014" stroke-width="2"/><g><rect x="70" y="140" width="440" height="70" rx="8" fill="#101014"/><rect x="70" y="226" width="440" height="70" rx="8" fill="#F2F0EC"/><rect x="70" y="312" width="440" height="70" rx="8" fill="#F2F0EC"/></g><g fill="#F2F0EC"><rect x="92" y="160" width="200" height="10" rx="5"/></g><g fill="#101014" opacity=".25"><rect x="92" y="246" width="160" height="10" rx="5"/><rect x="92" y="332" width="180" height="10" rx="5"/></g><g stroke="#8270B9" stroke-width="2"><line x1="620" y1="120" x2="700" y2="230"/><line x1="620" y1="120" x2="590" y2="270"/><line x1="700" y1="230" x2="640" y2="380"/><line x1="590" y1="270" x2="640" y2="380"/></g><g fill="#8270B9"><circle cx="620" cy="120" r="14"/><circle cx="700" cy="230" r="10"/><circle cx="590" cy="270" r="10"/><circle cx="640" cy="380" r="16"/></g>`,
+fin:`<rect width="800" height="500" fill="#14151b"/><g stroke="#fff" stroke-opacity=".08"><line x1="60" y1="140" x2="740" y2="140"/><line x1="60" y1="240" x2="740" y2="240"/><line x1="60" y1="340" x2="740" y2="340"/></g><polyline points="60,360 160,300 260,330 360,230 460,260 560,160 660,190 740,110" fill="none" stroke="#A9B9D9" stroke-width="3"/><polyline points="60,400 160,380 260,390 360,350 460,360 560,320 660,330 740,300" fill="none" stroke="#6fae98" stroke-width="2" opacity=".8"/><text x="60" y="80" font-family="Archivo" font-weight="800" font-size="40" fill="#F2F0EC">Monthly summary</text><text x="60" y="108" font-family="JetBrains Mono" font-size="13" fill="#C5C3CC">INCOME · EXPENSES · SAVINGS GOAL</text><rect x="60" y="430" width="300" height="10" rx="5" fill="#292735"/><rect x="60" y="430" width="190" height="10" rx="5" fill="#8270B9"/>`,
+mind:`<rect width="800" height="500" fill="#292735"/><circle cx="560" cy="120" r="200" fill="#8270B9" opacity=".3"/><rect x="70" y="70" width="320" height="56" rx="28" fill="#F2F0EC" opacity=".92"/><rect x="330" y="150" width="400" height="56" rx="28" fill="#8270B9"/><rect x="70" y="230" width="280" height="56" rx="28" fill="#F2F0EC" opacity=".92"/><g fill="#101014" opacity=".3"><rect x="96" y="94" width="200" height="8" rx="4"/><rect x="96" y="254" width="160" height="8" rx="4"/></g><path d="M70 410Q150 330 240 380T410 350T580 390T740 330" fill="none" stroke="#A9B9D9" stroke-width="3"/>`};
+const MOVIE_IMG="img/movie.jpg";
+art.movie=`<rect width="800" height="500" fill="#fff"/><image href="${MOVIE_IMG}" x="0" y="19" width="800" height="462"/>`;
+const MIND_IMG="img/mindmate.jpg";const SCH_IMG="img/scholarscout.jpg";const SHOTS={movie:MOVIE_IMG,mind:MIND_IMG,sch:SCH_IMG};
+art.sch=`<rect width="800" height="500" fill="#1a2140"/><image href="${SCH_IMG}" x="0" y="52" width="800" height="396"/>`;
+art.mind=`<rect width="800" height="500" fill="#eaf3f5"/><image href="${MIND_IMG}" x="0" y="23" width="800" height="454"/>`;
+art.stock=`<rect width="800" height="500" fill="#1B1A22"/><g stroke="#fff" stroke-opacity=".07"><line x1="60" y1="130" x2="740" y2="130"/><line x1="60" y1="230" x2="740" y2="230"/><line x1="60" y1="330" x2="740" y2="330"/></g><g stroke="#C5C3CC" stroke-width="2"><line x1="110" y1="300" x2="110" y2="390"/><line x1="170" y1="290" x2="170" y2="380"/><line x1="230" y1="260" x2="230" y2="350"/><line x1="290" y1="230" x2="290" y2="330"/><line x1="350" y1="210" x2="350" y2="300"/><line x1="410" y1="200" x2="410" y2="310"/><line x1="470" y1="170" x2="470" y2="270"/><line x1="530" y1="150" x2="530" y2="250"/><line x1="590" y1="130" x2="590" y2="220"/><line x1="650" y1="120" x2="650" y2="230"/></g><g fill="#A9B9D9"><rect x="98" y="330" width="24" height="40"/><rect x="218" y="280" width="24" height="50"/><rect x="278" y="250" width="24" height="60"/><rect x="398" y="225" width="24" height="60"/><rect x="518" y="175" width="24" height="55"/><rect x="578" y="150" width="24" height="45"/></g><g fill="#8270B9"><rect x="158" y="310" width="24" height="50"/><rect x="338" y="230" width="24" height="45"/><rect x="458" y="190" width="24" height="50"/><rect x="638" y="160" width="24" height="55"/></g><text x="60" y="72" font-family="Archivo" font-weight="900" font-size="44" fill="#F2F0EC">UP or DOWN?</text><text x="60" y="100" font-family="JetBrains Mono" font-size="14" fill="#C5C3CC">CLOSE[t+h] &gt; CLOSE[t]</text><g font-family="JetBrains Mono" font-size="13" text-anchor="middle" fill="#F2F0EC"><rect x="60" y="425" width="110" height="32" rx="16" fill="none" stroke="#A9B9D9"/><text x="115" y="446">BUY</text><rect x="184" y="425" width="110" height="32" rx="16" fill="none" stroke="#C5C3CC"/><text x="239" y="446">HOLD</text><rect x="308" y="425" width="110" height="32" rx="16" fill="none" stroke="#8270B9"/><text x="363" y="446">SELL</text></g>`;
+const STOCK_IMG="img/stock-trend.jpg";SHOTS.stock=STOCK_IMG;
+art.stock=`<rect width="800" height="500" fill="#181716"/><image href="${STOCK_IMG}" x="0" y="23" width="800" height="454"/>`;
+const FIN_IMG="img/finflow.jpg";SHOTS.fin=FIN_IMG;
+art.fin=`<rect width="800" height="500" fill="#0d0f14"/><image href="${FIN_IMG}" x="0" y="24" width="800" height="453"/>`;
+$("#pj").innerHTML=projects.map((p,i)=>`<article class="pf${i%2?" rev":""}"><button class="pn rv" data-i="${i}" aria-label="Open case study: ${E(p.n)}"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[p.v]}</svg></button><div class="pt rv"><div class="big-n" aria-hidden="true">0${i+1}</div><p class="mono">Project 0${i+1}</p><h3>${E(p.n)}</h3><p>${E(p.s)}</p><div class="st">${p.st.map(x=>`<span><b>${E(x[0])}</b>${E(x[1])}</span>`).join("")}</div><ol class="fl">${p.fl.map(x=>`<li>${E(x)}</li>`).join("")}</ol><div class="tg">${p.t.map(t=>`<span>${E(t)}</span>`).join("")}</div><button class="lnk" data-i="${i}">View case study →</button>${p.repo?`<a class="lnk" href="${E(p.repo)}" target="_blank" rel="noopener">GitHub ↗</a>`:""}${p.demo?`<a class="lnk" href="${E(p.demo)}" target="_blank" rel="noopener">Live demo ↗</a>`:""}</div></article>`).join("");
+const dlg=$("#dlg");
+$("#pj").onclick=e=>{const b=e.target.closest("[data-i]");if(!b)return;const i=b.dataset.i,p=projects[i];$("#dn").textContent=`Project 0${+i+1}`;$("#dt").textContent=p.n;$("#dtech").textContent=p.t.join(" · ");$("#dst").innerHTML=p.st.map(x=>`<span><b>${E(x[0])}</b>${E(x[1])}</span>`).join("");$("#dimg").hidden=!p.shot;if(p.shot){$("#dimg").src=SHOTS[p.v];$("#dimg").alt="Screenshot of "+p.n}$("#dnote").textContent=p.shot?"Real screenshot.":"Illustrative preview, not a screenshot.";$("#dfl").innerHTML=p.fl.map(x=>`<li>${E(x)}</li>`).join("");$("#dp").innerHTML=p.p.map(x=>`<li>${E(x)}</li>`).join("");
+const L=(u,l)=>u?`<a class="btn p" href="${E(u)}" target="_blank" rel="noopener">${l}</a>`:`<span class="tba">${l} link to be added</span>`;$("#dl").innerHTML=L(p.repo,"GitHub")+L(p.demo,"Live demo");dlg.showModal()};
+$("#dx").onclick=()=>dlg.close();dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+if(FINE&&!RM){$("#pj").addEventListener("pointermove",e=>{const c=e.target.closest(".pn");if(!c)return;const r=c.getBoundingClientRect();c.style.transform=`perspective(900px) rotateY(${((e.clientX-r.left)/r.width-.5)*4}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*4}deg) translateY(-3px)`});$("#pj").addEventListener("pointerout",e=>{const c=e.target.closest(".pn");if(c)c.style.transform=""})}
+/* achievements, certs */
+$("#ac").innerHTML=wins.map((w,i)=>`<div class="ar"><span class="mono">Win</span><div><h3>${E(w[0])} <span class="serif" style="font-weight:400;color:var(--st)">${E(w[1])}</span></h3><p>${E(w[2])}</p></div></div>`).join("");
+/* Certificate images: set c[2] in the certs list to an image (data URI) to publish it for all visitors. Open the page with #edit to preview uploads in your own browser. */
+const EDIT=location.hash==="#edit";let imgs=[];try{imgs=JSON.parse(localStorage.getItem("certImgs")||"[]")}catch(e){}
+const svI=()=>{try{localStorage.setItem("certImgs",JSON.stringify(imgs))}catch(e){$("#cnote").textContent="Could not save: browser storage is full or blocked."}};
+const rs=(f,cb)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);cb(c.toDataURL("image/jpeg",.85))};im.src=r.result};r.readAsDataURL(f)};
+function drawCerts(first){const mk=(c,i)=>{const im=c[2]||(EDIT&&imgs[i]);return `<div class="gl ct ${first?"rv":"in rv"}"><span class="mono">${E(c[1])}</span>${im?`<button class="cth" data-i="${i}" aria-label="View certificate: ${E(c[0])}"><img src="${E(im)}" alt="Certificate: ${E(c[0])}" loading="lazy"></button>`:'<div class="cph mono">Certificate image to be added</div>'}<h3>${E(c[0])}</h3>${EDIT?`<div class="row" style="margin:12px 0 0"><label class="btn">${im?"Replace":"Upload"} image<input type="file" accept="image/*" data-i="${i}" hidden></label>${imgs[i]?`<button class="btn" data-rm="${i}" type="button">Remove</button>`:""}</div>`:""}</div>`};$("#cg").innerHTML=certs.slice(0,4).map(mk).join("");$("#cg2").innerHTML=certs.slice(4).map((c,i)=>mk(c,i+4)).join("")}
+drawCerts(1);
+if(EDIT)$("#cg").insertAdjacentHTML("beforebegin",'<p class="mono" id="cnote" style="color:var(--st)">Edit mode: uploaded images are saved only in this browser, as a preview. To publish them for every visitor, send the images to Claude.</p>');
+const lb=$("#lb");
+const cl=e=>{const b=e.target.closest(".cth");if(b){const i=+b.dataset.i,c=certs[i];$("#lbi").src=c[2]||(EDIT&&imgs[i]);$("#lbi").alt="Certificate: "+c[0];$("#lbc").textContent=c[0]+" · "+c[1];lb.showModal()}const r=e.target.closest("[data-rm]");if(r){imgs[+r.dataset.rm]=null;svI();drawCerts()}};$("#cg").onclick=cl;$("#cg2").onclick=cl;
+$("#cg").onchange=$("#cg2").onchange=e=>{const f=e.target.files&&e.target.files[0];if(f)rs(f,d=>{imgs[+e.target.dataset.i]=d;svI();drawCerts()})};
+$("#lbx").onclick=()=>lb.close();lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+/* reveal, dock, progress, parallax */
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rv.unobserve(e.target)}}),{threshold:.12});$$(".rv").forEach(x=>rv.observe(x));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#dock a").forEach(a=>{const on=a.getAttribute("href")==="#"+e.target.id;a.classList.toggle("on",on);on?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current")})}),{rootMargin:"-45% 0px -50% 0px"});const act=()=>{const h=document.documentElement;let c=secs[0];secs.forEach(s=>{if(s.getBoundingClientRect().top<=innerHeight*.4)c=s});if(h.scrollTop+innerHeight>=h.scrollHeight-4)c=secs[secs.length-1];$$("#dock a").forEach(a=>{const on=a.getAttribute("href")==="#"+c.id;a.classList.toggle("on",on);on?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current")})};addEventListener("scroll",act,{passive:true});act();
+addEventListener("scroll",()=>{const h=document.documentElement,y=h.scrollTop;$("#prog").style.width=y/(h.scrollHeight-h.clientHeight)*100+"%";if(!RM&&y<1400){$("#o1").style.transform=`translateY(${y*.15}px)`;$("#o2").style.transform=`translateY(${-y*.1}px)`}},{passive:true});
+/* robot */
+const eyes=$$("#eyes .eye"),msgs=["Hi Urvee! Ready to explore some data?","Let’s turn numbers into insights.","Curiosity detected. Let’s build something.","Loading new possibilities..."];
+if(FINE&&!RM)addEventListener("pointermove",e=>{const r=$("#robot").getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(6,d/50);$("#eyes").style.transform=`translate(${dx/d*k}px,${dy/d*k*.6}px)`;const h=$("#head");h.style.transformOrigin="100px 144px";h.style.transform=`rotate(${Math.max(-4,Math.min(4,dx/90))}deg)`});
+let mi=0;const say=()=>{const b=$("#say");b.style.opacity=0;setTimeout(()=>{b.textContent=msgs[++mi%msgs.length];b.style.opacity=1},500)};if(!RM)setInterval(say,7000);$("#robot").onclick=say;
+/* maximalism layer */
+
+$$(".mq").forEach(m=>{const h=m.dataset.t.split("|").map(t=>`<span>${t}</span>`).join("");m.innerHTML=`<div>${h+h+h+h}</div>`});
+$(".name").setAttribute("aria-label","Urvee Sharma");$$(".name span").forEach(s=>s.innerHTML=[...s.textContent].map(c=>`<i>${c}</i>`).join(""));
+if(FINE&&!RM){const R=document.documentElement.style;addEventListener("pointermove",e=>{R.setProperty("--mx",e.clientX+"px");R.setProperty("--my",e.clientY+"px");$$(".fc").forEach(c=>{const d=+c.dataset.d;c.style.transform=`translate(${(e.clientX/innerWidth-.5)*d}px,${(e.clientY/innerHeight-.5)*d}px)`})});
+$$(".btn").forEach(b=>{b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener("pointerleave",()=>b.style.transform="")})}
+const cu=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cu.unobserve(e.target);const el=e.target,to=+el.dataset.to,dp=+el.dataset.dp||0,s=el.dataset.s||"",t0=performance.now();const f=t=>{const k=RM?1:Math.min(1,(t-t0)/1400);el.textContent=(to*(1-Math.pow(1-k,3))).toFixed(dp)+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});$$("[data-to]").forEach(x=>cu.observe(x));
+const T=$("#to"),out=t=>{T.innerHTML+=t+"\n";T.scrollTop=T.scrollHeight};
+const cmds={help:()=>"commands: <b>about</b> · <b>skills</b> · <b>projects</b> · <b>experience</b> · <b>achievements</b> · <b>contact</b> · <b>clear</b>",about:()=>"Urvee Sharma — B.Tech CSE (Data Science), SRM IST Delhi NCR. CGPA 9.69/10. Graduating 2028.",skills:()=>skills.map(g=>`<b>${g[0]}</b>: ${g[1].map(i=>i[0]).join(", ")}`).join("\n"),projects:()=>projects.map((p,i)=>`<b>0${i+1}</b> ${p.n} [${p.t.join(", ")}]`).join("\n"),experience:()=>"Cybersecurity Intern, Auxiliary Digitech (1 May – 31 Jul 2026): networking, SentinelOne, Zscaler, rules and dashboards.",achievements:()=>wins.map(w=>`<b>${w[0]} ${w[1]}</b> — ${w[2]}`).join("\n"),contact:()=>"urvee.sharma0111@gmail.com · linkedin.com/in/urvee-sharma · github.com/2hina"};
+out("Welcome. Type <b>help</b> to begin.");
+/* scrolling assistant bot */
+const bot=$("#bot"),bb=$("#bb"),bp=$("#bp"),BL=$("#bl"),BQ=$("#bq"),BI=$("#bi"),EM="urvee.sharma0111@gmail.com";
+const tips={about:"Curious about Urvee? Ask me.",skills:"Try the terminal below.",experience:"Ask me about the internship.",projects:"Open a case study for details.",achievements:"Hackathons and a GSSoC role.",certifications:"Four certifications so far.",contact:"Want to reach Urvee? I can draft the email."};
+let lastId="",bt0,lastY=scrollY,flow=null,draft={},greeted=0;
+function botSync(){const h=document.documentElement,y=h.scrollTop,p=y/((h.scrollHeight-h.clientHeight)||1);bot.classList.toggle("off",y<innerHeight*.5||!bp.hidden);bot.style.top=(84+p*(innerHeight-260))+"px";$("#bEyes").style.transform=`translateY(${y>lastY?3:y<lastY?-3:0}px)`;lastY=y;const a=$("#dock a.on"),id=a?a.getAttribute("href").slice(1):"home";if(id!==lastId){lastId=id;if(tips[id]&&!bot.classList.contains("off")){bb.textContent=tips[id];bb.classList.add("on");clearTimeout(bt0);bt0=setTimeout(()=>bb.classList.remove("on"),4500)}}}
+addEventListener("scroll",botSync,{passive:true});addEventListener("resize",botSync);botSync();
+const bm=(t,c)=>{BL.insertAdjacentHTML("beforeend",`<p class="${c||"bm"}">${t}</p>`);BL.scrollTop=BL.scrollHeight};
+const chips=l=>BQ.innerHTML=l.map(x=>`<button type="button">${x}</button>`).join("");
+const main=["Projects","Skills","Experience","Resume","Send a message"];
+const A=[[/project|built/,()=>projects.map((p,i)=>`0${i+1} ${p.n} (${p.t.join(", ")})`).join("\n")+"\nOpen a case study in the Projects section."],[/skill|tech|stack|python|sql|tool/,()=>skills.map(g=>`${g[0]}: ${g[1].map(i=>i[0]).join(", ")}`).join("\n")],[/intern|experience|cyber|sentinel|zscaler|network/,()=>"Cybersecurity Intern at Auxiliary Digitech (1 May – 31 Jul 2026): networking fundamentals, SentinelOne and Zscaler, rules and dashboards."],[/achiev|hackathon|ideathon|gssoc|win/,()=>wins.map(w=>`${w[0]} ${w[1]}: ${w[2]}`).join("\n")],[/cert|course/,()=>certs.map(c=>`${c[0]} (${c[1]})`).join("\n")],[/resume|cv/,()=>`The resume is a PDF download.<br><a class="btn" href="Urvee_Sharma_Resume.pdf" download>Download resume</a>`],[/linkedin|github/,()=>`<a class="btn" href="https://linkedin.com/in/urvee-sharma" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/2hina" target="_blank" rel="noopener">GitHub</a>`],[/who|about|urvee|cgpa|study|college|univers|graduat/,()=>"Urvee Sharma is a third-year B.Tech CSE (Data Science) student at SRM IST, Delhi NCR. CGPA 9.69/10, graduating 2028."],[/^(hi|hello|hey)/,()=>"Hello! Ask about projects, skills or the internship, or I can help you send a message."]];
+function ask(q){const s=q.toLowerCase();
+if(flow){if(s==="cancel"){flow=null;bm("No problem. What else can I help with?");chips(main);return}
+if(flow==="n"){draft.n=q;flow="e";bm(`Nice to meet you, ${E(q)}. What’s your email, so Urvee can reply? Type <b>skip</b> if you’d rather not.`);return}
+if(flow==="e"){draft.e=/skip/.test(s)?"":q;flow="m";bm("What would you like to say?");return}
+if(flow==="m"){const href=`mailto:${EM}?subject=${encodeURIComponent("Portfolio message from "+draft.n)}&body=${encodeURIComponent(q+"\n\n— "+draft.n+(draft.e?" ("+draft.e+")":""))}`;flow=null;bm(`Your message is ready. I can’t send email myself, so this button opens your email app with everything filled in. Press send there.<br><a class="btn p" href="${E(href)}">Open email draft</a>`);chips(["Projects","LinkedIn","Send a message"]);return}}
+if(/send|message|mail|write|reach|hire|contact/.test(s)){flow="n";bm("Happy to help. What’s your name?");chips(["Cancel"]);return}
+const m=A.find(a=>a[0].test(s));bm(m?m[1]():"I can answer questions about Urvee’s projects, skills, internship, achievements and certifications, or help you send her a message.");chips(main)}
+const say2=q=>{bm(E(q),"me");ask(q)};
+$("#bf").onsubmit=e=>{e.preventDefault();const v=BI.value.trim();BI.value="";if(v)say2(v)};
+BQ.onclick=e=>{const b=e.target.closest("button");if(b)say2(b.textContent)};
+const openB=()=>{bp.hidden=false;$("#bt").setAttribute("aria-expanded","true");botSync();if(!greeted){greeted=1;bm("Hi! I’m Urvee’s portfolio assistant. Ask about her work, or I can help you send her a message.");chips(main)}BI.focus()};
+const closeB=()=>{bp.hidden=true;$("#bt").setAttribute("aria-expanded","false");botSync();$("#bt").focus()};
+$("#bt").onclick=openB;$("#bx").onclick=closeB;addEventListener("keydown",e=>{if(e.key==="Escape"&&!bp.hidden)closeB()});
+/* Data Catcher game */
+(function(){const c=$("#gc"),x=c.getContext("2d"),W=800,H=320,G=["0","1","μ","Σ","σ"];let run=0,pause=0,sc=0,lv=3,best=0,px=W/2,tx=W/2,it=[],t=0,fl=0;const K={};
+const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h)};
+const hud=()=>{$("#gs").textContent=sc;$("#gb").textContent=best;$("#gv").textContent=lv};
+function draw(){x.clearRect(0,0,W,H);x.strokeStyle="rgba(255,255,255,.05)";x.lineWidth=1;for(let i=0;i<W;i+=40){x.beginPath();x.moveTo(i,0);x.lineTo(i,H);x.stroke()}x.textAlign="center";
+it.forEach(o=>{if(o.b){x.strokeStyle="#c97b84";x.lineWidth=2;rr(o.x-14,o.y-14,28,28,6);x.stroke();x.fillStyle="#c97b84";x.font="700 18px Archivo";x.fillText("×",o.x,o.y+6)}else{x.fillStyle="#A9B9D9";x.beginPath();x.arc(o.x,o.y,15,0,6.3);x.fill();x.fillStyle="#101014";x.font="700 15px Archivo";x.fillText(o.l,o.x,o.y+5)}});
+x.fillStyle="#C5C3CC";rr(px-26,H-64,52,36,14);x.fill();x.fillStyle="#101014";rr(px-20,H-58,40,24,10);x.fill();x.fillStyle=fl>0?"#F2F0EC":"#A9B9D9";x.fillRect(px-13,H-49,9,4);x.fillRect(px+4,H-49,9,4);x.fillStyle="#8270B9";rr(px-17,H-26,34,16,7);x.fill()}
+function loop(){if(run&&!pause){t++;if(K.ArrowLeft)tx-=10;if(K.ArrowRight)tx+=10;tx=Math.max(28,Math.min(W-28,tx));px+=(tx-px)*.3;fl--;
+if(t%Math.max(16,46-Math.floor(sc/2))==0)it.push({x:30+Math.random()*(W-60),y:-20,v:2.4+Math.random()*1.4+sc*.04,b:Math.random()<.3,l:G[Math.random()*5|0]});
+it.forEach(o=>o.y+=o.v);
+it=it.filter(o=>{if(o.y>H-66&&o.y<H-20&&Math.abs(o.x-px)<36){if(o.b){lv--;fl=12}else sc++;hud();return false}return o.y<H+30});
+if(lv<=0){run=0;best=Math.max(best,sc);hud();$("#gm").textContent=`Game over. You caught ${sc} data points. Best: ${best}.`;$("#gp").textContent="Play again";$("#gq").disabled=true}}
+if(!pause)draw();requestAnimationFrame(loop)}
+$("#gp").onclick=()=>{sc=0;lv=3;it=[];t=0;run=1;hud();$("#gm").textContent="Go! Arrow keys or drag to move.";$("#gp").textContent="Restart";$("#gq").disabled=false;c.focus({preventScroll:true})};
+$("#gq").onclick=()=>{run=0;best=Math.max(best,sc);hud();K.ArrowLeft=K.ArrowRight=0;$("#gq").disabled=true;$("#gm").textContent=`Game stopped. Score: ${sc}. Best: ${best}.`;$("#gp").textContent="Play again";$("#gp").focus()};
+c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();tx=(e.clientX-r.left)/r.width*W});
+c.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){K[e.key]=1;e.preventDefault()}});c.addEventListener("keyup",e=>{K[e.key]=0});c.addEventListener("blur",()=>{K.ArrowLeft=K.ArrowRight=0});
+new IntersectionObserver(e=>{pause=!e[0].isIntersecting}).observe(c);hud();requestAnimationFrame(loop)})();
+$("#tf").onsubmit=e=>{e.preventDefault();const v=$("#ti").value.trim().toLowerCase();$("#ti").value="";if(!v)return;if(v==="clear"){T.innerHTML="";return}out("<b>$</b> "+E(v));out(cmds[v]?cmds[v]():"command not found: "+E(v)+" (try help)")};
+</script>
+</body>
+</html>
